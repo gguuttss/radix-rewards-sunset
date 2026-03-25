@@ -107,7 +107,7 @@ export const App = () => {
       {/* Hero */}
       <section className="mb-16">
         <h1 className="mb-6 text-5xl font-bold tracking-tight text-white">
-          Season 1 is over.
+          Season 1 has concluded.
         </h1>
         <p className="mb-3 text-lg leading-relaxed text-white/60">
           The Radix Rewards incentive program run by the Radix Foundation has
